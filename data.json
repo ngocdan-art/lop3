@@ -15550,68 +15550,188 @@
       ],
       "ta3_u2": [
         {
-          "id": "conv_ta3_u2_1",
-          "title": "Hội thoại Unit 2 — Our names",
+          "id": "conv_1798725234556",
+          "title": "Hỏi tên tuổi",
           "roles": [
-            "A",
-            "B"
+            "Q",
+            "A"
           ],
           "lines": [
             {
+              "speaker": "Q",
+              "text": "What's your name?",
+              "vi": ""
+            },
+            {
               "speaker": "A",
-              "text": "Hello!",
-              "vi": "Xin chào!"
+              "text": "My name's Nam.",
+              "vi": ""
+            },
+            {
+              "speaker": "Q",
+              "text": "What's your name?",
+              "vi": ""
+            },
+            {
+              "speaker": "A",
+              "text": "My name's Mary.",
+              "vi": ""
+            },
+            {
+              "speaker": "Q",
+              "text": "How old are you?",
+              "vi": ""
+            },
+            {
+              "speaker": "A",
+              "text": "I'm eight years old.",
+              "vi": ""
+            },
+            {
+              "speaker": "Q",
+              "text": "How old are you?",
+              "vi": ""
+            },
+            {
+              "speaker": "A",
+              "text": "I'm seven.",
+              "vi": ""
             }
           ]
         }
       ],
       "ta3_u3": [
         {
-          "id": "conv_ta3_u3_1",
-          "title": "Hội thoại Unit 3 — Our friends",
+          "id": "conv_1798725388852",
+          "title": "Hội thoại 1",
           "roles": [
-            "A",
-            "B"
+            "Q",
+            "A"
           ],
           "lines": [
             {
+              "speaker": "Q",
+              "text": "Is this Linh?",
+              "vi": ""
+            },
+            {
               "speaker": "A",
-              "text": "Hello!",
-              "vi": "Xin chào!"
+              "text": "Yes, it is.",
+              "vi": ""
+            },
+            {
+              "speaker": "Q",
+              "text": "Is that Bill?",
+              "vi": ""
+            },
+            {
+              "speaker": "A",
+              "text": "No, it isn't. It's Ben.",
+              "vi": ""
+            },
+            {
+              "speaker": "Q",
+              "text": "Is that Mr Long?",
+              "vi": ""
+            },
+            {
+              "speaker": "A",
+              "text": "Yes, it is.",
+              "vi": ""
+            },
+            {
+              "speaker": "Q",
+              "text": "Is this Mary?",
+              "vi": ""
+            },
+            {
+              "speaker": "A",
+              "text": "No, it isn't. It's Lucy.",
+              "vi": ""
             }
           ]
         }
       ],
       "ta3_u4": [
         {
-          "id": "conv_ta3_u4_1",
-          "title": "Hội thoại Unit 4 — Our bodies",
+          "id": "conv_1798725437113",
+          "title": "Hội thoại 1",
           "roles": [
-            "A",
-            "B"
+            "Mom",
+            "Kid"
           ],
           "lines": [
             {
-              "speaker": "A",
-              "text": "Hello!",
-              "vi": "Xin chào!"
+              "speaker": "Mom",
+              "text": "Let me ask! What's this?",
+              "vi": ""
+            },
+            {
+              "speaker": "Kid",
+              "text": "It's a nose.",
+              "vi": ""
+            },
+            {
+              "speaker": "Mom",
+              "text": "What's that?",
+              "vi": ""
+            },
+            {
+              "speaker": "Kid",
+              "text": "It's an ear.",
+              "vi": ""
+            },
+            {
+              "speaker": "Mom",
+              "text": "Touch your hair, please!",
+              "vi": ""
+            },
+            {
+              "speaker": "Kid",
+              "text": "Touch my hair!",
+              "vi": ""
+            },
+            {
+              "speaker": "Mom",
+              "text": "Open your mouth!",
+              "vi": ""
+            },
+            {
+              "speaker": "Kid",
+              "text": "Open my mouth!",
+              "vi": ""
             }
           ]
         }
       ],
       "ta3_u5": [
         {
-          "id": "conv_ta3_u5_1",
-          "title": "Hội thoại Unit 5 — My hobbies",
+          "id": "conv_1798725516315",
+          "title": "Hội thoại 1",
           "roles": [
-            "A",
-            "B"
+            "Mom",
+            "Kid"
           ],
           "lines": [
             {
-              "speaker": "A",
-              "text": "Hello!",
-              "vi": "Xin chào!"
+              "speaker": "Mom",
+              "text": "What's your hobby, Ben?",
+              "vi": ""
+            },
+            {
+              "speaker": "Kid",
+              "text": "It's drawing. What's your hobby, Mom?",
+              "vi": ""
+            },
+            {
+              "speaker": "Mom",
+              "text": "I like cooking.",
+              "vi": ""
+            },
+            {
+              "speaker": "Kid",
+              "text": "I like running, too!",
+              "vi": ""
             }
           ]
         }
@@ -15635,85 +15755,240 @@
       ],
       "ta3_u6": [
         {
-          "id": "conv_ta3_u6_1",
-          "title": "Hội thoại Unit 6 — Our school",
+          "id": "conv_1798725563645",
+          "title": "Hội thoại 1",
           "roles": [
-            "A",
-            "B"
+            "Parent",
+            "Child"
           ],
           "lines": [
             {
-              "speaker": "A",
-              "text": "Hello!",
-              "vi": "Xin chào!"
+              "speaker": "Parent",
+              "text": "Welcome to our school! Is this your classroom?",
+              "vi": ""
+            },
+            {
+              "speaker": "Child",
+              "text": "Yes, it is.",
+              "vi": ""
+            },
+            {
+              "speaker": "Parent",
+              "text": "Is that our library?",
+              "vi": ""
+            },
+            {
+              "speaker": "Child",
+              "text": "Yes, it is.",
+              "vi": ""
+            },
+            {
+              "speaker": "Parent",
+              "text": "Let's go to the art room.",
+              "vi": ""
+            },
+            {
+              "speaker": "Child",
+              "text": "OK, let's go! I like drawing.",
+              "vi": ""
             }
           ]
         }
       ],
       "ta3_u7": [
         {
-          "id": "conv_ta3_u7_1",
-          "title": "Hội thoại Unit 7 — Classroom instructions",
+          "id": "conv_1798725720484",
+          "title": "Hội thoại 1",
           "roles": [
-            "A",
-            "B"
+            "Q",
+            "A"
           ],
           "lines": [
             {
+              "speaker": "Q",
+              "text": "Stand up, please!",
+              "vi": ""
+            },
+            {
               "speaker": "A",
-              "text": "Hello!",
-              "vi": "Xin chào!"
+              "text": "Yes, teacher.",
+              "vi": ""
+            },
+            {
+              "speaker": "Q",
+              "text": "Open your book, please!",
+              "vi": ""
+            },
+            {
+              "speaker": "A",
+              "text": "OK.",
+              "vi": ""
+            },
+            {
+              "speaker": "Q",
+              "text": "May I come in?",
+              "vi": ""
+            },
+            {
+              "speaker": "A",
+              "text": "Yes, you can.",
+              "vi": ""
+            },
+            {
+              "speaker": "Q",
+              "text": "May I go out?",
+              "vi": ""
+            },
+            {
+              "speaker": "A",
+              "text": "Yes, you can.",
+              "vi": ""
+            },
+            {
+              "speaker": "Q",
+              "text": "May I open the book?",
+              "vi": ""
+            },
+            {
+              "speaker": "A",
+              "text": "No, you can't.",
+              "vi": ""
+            },
+            {
+              "speaker": "Q",
+              "text": "May I speak Vietnamese?",
+              "vi": ""
+            },
+            {
+              "speaker": "A",
+              "text": "No, you can't.",
+              "vi": ""
             }
           ]
         }
       ],
       "ta3_u8": [
         {
-          "id": "conv_ta3_u8_1",
-          "title": "Hội thoại Unit 8 — My school things",
+          "id": "conv_1798725757750",
+          "title": "Hội thoại 1",
           "roles": [
-            "A",
-            "B"
+            "Ben",
+            "Child"
           ],
           "lines": [
             {
-              "speaker": "A",
-              "text": "Hello!",
-              "vi": "Xin chào!"
+              "speaker": "Ben",
+              "text": "Look! I have a pen. It's nice.",
+              "vi": ""
+            },
+            {
+              "speaker": "Child",
+              "text": "I have a ruler, too.",
+              "vi": ""
+            },
+            {
+              "speaker": "Ben",
+              "text": "Do you have a notebook?",
+              "vi": ""
+            },
+            {
+              "speaker": "Child",
+              "text": "Yes, I do.",
+              "vi": ""
+            },
+            {
+              "speaker": "Ben",
+              "text": "Do you have an eraser?",
+              "vi": ""
+            },
+            {
+              "speaker": "Child",
+              "text": "No, I don't. I have a pencil case.",
+              "vi": ""
             }
           ]
         }
       ],
       "ta3_u9": [
         {
-          "id": "conv_ta3_u9_1",
-          "title": "Hội thoại Unit 9 — Colours",
+          "id": "conv_1798725788963",
+          "title": "Hội thoại 1",
           "roles": [
-            "A",
-            "B"
+            "Parent",
+            "Child"
           ],
           "lines": [
             {
-              "speaker": "A",
-              "text": "Hello!",
-              "vi": "Xin chào!"
+              "speaker": "Parent",
+              "text": "Do you have an eraser?",
+              "vi": ""
+            },
+            {
+              "speaker": "Child",
+              "text": "Yes, I do.",
+              "vi": ""
+            },
+            {
+              "speaker": "Parent",
+              "text": "What colour is it?",
+              "vi": ""
+            },
+            {
+              "speaker": "Child",
+              "text": "It's blue.",
+              "vi": ""
+            },
+            {
+              "speaker": "Parent",
+              "text": "Do you have pencils?",
+              "vi": ""
+            },
+            {
+              "speaker": "Child",
+              "text": "Yes, I do.",
+              "vi": ""
+            },
+            {
+              "speaker": "Parent",
+              "text": "What colour are they?",
+              "vi": ""
+            },
+            {
+              "speaker": "Child",
+              "text": "They're green.",
+              "vi": ""
             }
           ]
         }
       ],
       "ta3_u10": [
         {
-          "id": "conv_ta3_u10_1",
-          "title": "Hội thoại Unit 10 — Break time activities",
+          "id": "conv_1798725842870",
+          "title": "Hội thoại 10",
           "roles": [
-            "A",
-            "B"
+            "Parent",
+            "Child"
           ],
           "lines": [
             {
-              "speaker": "A",
-              "text": "Hello!",
-              "vi": "Xin chào!"
+              "speaker": "Parent",
+              "text": "It's break time! What do you do at break time?",
+              "vi": ""
+            },
+            {
+              "speaker": "Child",
+              "text": "I play football. What about you?",
+              "vi": ""
+            },
+            {
+              "speaker": "Parent",
+              "text": "I play badminton. Do you play chess?",
+              "vi": ""
+            },
+            {
+              "speaker": "Child",
+              "text": "No, I don't. I do word puzzles and chat with my friends.",
+              "vi": ""
             }
           ]
         }
@@ -15735,23 +16010,7 @@
           ]
         }
       ],
-      "ta3_u11": [
-        {
-          "id": "conv_ta3_u11_1",
-          "title": "Hội thoại Unit 11 — My family",
-          "roles": [
-            "A",
-            "B"
-          ],
-          "lines": [
-            {
-              "speaker": "A",
-              "text": "Hello!",
-              "vi": "Xin chào!"
-            }
-          ]
-        }
-      ],
+      "ta3_u11": [],
       "ta3_u12": [
         {
           "id": "conv_ta3_u12_1",
@@ -16970,5 +17229,5 @@
       }
     }
   },
-  "updatedAt": "2026-12-31T13:10:20.213Z"
+  "updatedAt": "2026-12-31T14:06:00.276Z"
 }
